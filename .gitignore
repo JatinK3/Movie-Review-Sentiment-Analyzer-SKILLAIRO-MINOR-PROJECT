@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.venv
+.env
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# Datasets (Large Files)
+*.zip
+*.tar.gz
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
